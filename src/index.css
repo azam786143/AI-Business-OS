@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-navy-dark: #F8FAFC;
+  --color-navy: #FFFFFF;
+  --color-navy-light: #E2E8F0;
+  --color-navy-card: #FFFFFF;
+  --color-teal: #4F46E5;
+  --color-teal-light: #6366F1;
+  --color-mint: #0EA5E9;
+  --color-mint-light: #38BDF8;
+  --color-white-cream: #0F172A;
+}
+
+/* Custom CSS animations */
+@keyframes pulseHighlight {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.4);
+    border-color: #4F46E5;
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px 4px rgba(79, 70, 229, 0.6);
+    border-color: #4F46E5;
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(79, 70, 229, 0);
+  }
+}
+
+.pulse-highlight {
+  animation: pulseHighlight 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+body {
+  background-color: #F8FAFC;
+  color: #0F172A;
+  font-family: var(--font-sans);
+}
+
